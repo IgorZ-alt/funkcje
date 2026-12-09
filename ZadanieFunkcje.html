@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zestaw funkcji JavaScript</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Zestaw funkcji JavaScript</h1>
+
+        <!-- Wspólny kontener wyniku dla zadań KALKULATOR i BMI -->
+        <div class="wynik-box">
+            <strong>Kontener <code>#wynik</code>:</strong>
+            <div id="wynik">Tutaj pojawią się wyniki z KALKULATOR oraz BMI...</div>
+        </div>
+
+        <!-- 1. SUMA -->
+        <section class="zadanie">
+            <h2>1. SUMA</h2>
+            <button onclick="SUMA()">Uruchom SUMA</button>
+            <div id="out-suma" class="output"></div>
+        </section>
+
+        <!-- 2. PODSTAWY -->
+        <section class="zadanie">
+            <h2>2. PODSTAWY</h2>
+            <button onclick="PODSTAWY()">Uruchom PODSTAWY</button>
+            <div id="out-podstawy" class="output"></div>
+        </section>
+
+        <!-- 3. KALKULATOR -->
+        <section class="zadanie">
+            <h2>3. KALKULATOR (wynik w #wynik)</h2>
+            <button onclick="KALKULATOR()">Uruchom KALKULATOR</button>
+        </section>
+
+        <!-- 4. MAKS -->
+        <section class="zadanie">
+            <h2>4. MAKS</h2>
+            <button onclick="MAKS()">Uruchom MAKS</button>
+            <div id="out-maks" class="output"></div>
+        </section>
+
+        <!-- 5. WZROST -->
+        <section class="zadanie">
+            <h2>5. WZROST</h2>
+            <button onclick="WZROST()">Uruchom WZROST</button>
+            <div id="out-wzrost" class="output"></div>
+        </section>
+
+        <!-- 6. BMI -->
+        <section class="zadanie">
+            <h2>6. BMI (wynik w #wynik)</h2>
+            <button onclick="BMI()">Uruchom BMI</button>
+        </section>
+
+        <!-- 7. STARSZY -->
+        <section class="zadanie">
+            <h2>7. STARSZY</h2>
+            <div class="row">
+                <label>Osoba 1: <input type="date" id="data1"></label>
+                <label>Osoba 2: <input type="date" id="data2"></label>
+                <button onclick="STARSZY()">Sprawdź kto starszy</button>
+            </div>
+        </section>
+
+        <!-- 8. PRZESTEPNY -->
+        <section class="zadanie">
+            <h2>8. PRZESTĘPNY (wynik w konsoli F12)</h2>
+            <div class="row">
+                <input type="number" id="rok-input" placeholder="Wpisz rok, np. 2024">
+                <button onclick="PRZESTEPNY(Number(document.getElementById('rok-input').value))">Sprawdź rok</button>
+            </div>
+        </section>
+
+        <!-- 9. SIŁA -->
+        <section class="zadanie">
+            <h2>9. SIŁA HASŁA</h2>
+            <input type="text" id="haslo-input" placeholder="Wpisz hasło..." oninput="SILA()">
+            <div id="sila-wynik" class="output"></div>
+        </section>
+
+        <!-- 10. TRÓJKĄT -->
+        <section class="zadanie">
+            <h2>10. TRÓJKĄT (wynik w konsoli F12)</h2>
+            <button onclick="TROJKAT()">Uruchom TROJKAT</button>
+        </section>
+
+        <!-- 11. SZYFR -->
+        <section class="zadanie">
+            <h2>11. SZYFR CEZARA (+2)</h2>
+            <div class="szyfr-row">
+                <input type="text" id="szyfr-input" placeholder="Wpisz tekst do zaszyfrowania..." onkeyup="SZYFR()">
+                <span id="szyfr-wynik" class="szyfr-out"></span>
+            </div>
+        </section>
+    </div>
+
+    <script src="Funkcje.js"></script>
+</body>
+</html>
